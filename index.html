@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>World Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat">
+  <div class="header">🌍 World Chat</div>
+
+  <div id="login">
+    <input id="username" placeholder="Введите имя">
+    <button onclick="login()">Войти</button>
+  </div>
+
+  <div id="chat" style="display:none">
+    <div id="messages" class="messages"></div>
+    <div class="input">
+      <input id="text" placeholder="Сообщение...">
+      <button onclick="send()">Отпр.</button>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
